@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://freeaigenerator-reference.onrender.com/sitemap.xml
